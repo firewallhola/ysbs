@@ -2,7 +2,7 @@
 import { useState, useEffect, useRef } from "react";
 import { useRouter } from "next/navigation";
 import Footer from "@/components/Footer";
-import Header from "@/components/Header"
+
 
 
 export default function ForgotPage() {
