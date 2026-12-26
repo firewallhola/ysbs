@@ -4,6 +4,6 @@ export default function robots() {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://work.digitalallght.com/otis/sitemap.xml",
+    sitemap: "https://work.digitalallght.com/ysbs/sitemap.xml",
   };
 }

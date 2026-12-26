@@ -14,23 +14,23 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  metadataBase: new URL("https://work.digitalallght.com/otis/"),
+  metadataBase: new URL("https://work.digitalallght.com/ysbs/"),
   verification: {
   google: "ZVxknKzLE0r7XA1U3HmYjlZo4cjUsczwF69VKbQNBUo",
 },
 
-  title: "otis Alight Worklife: Benefits, 401(k) & Pay Login",
-  description: "otis Alight Worklife sign in — manage otis Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
+  title: "ysbs Alight Worklife: Benefits, 401(k) & Pay Login",
+  description: "ysbs Alight Worklife sign in — manage ysbs Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
 
   icons: {
-    icon: "/otis/workk.svg",
-    shortcut: "/otis/workk.svg",
-    apple: "/otis/workk.svg",
+    icon: "/ysbs/workk.svg",
+    shortcut: "/ysbs/workk.svg",
+    apple: "/ysbs/workk.svg",
   },
 
   keywords: [
-    "otis",
-    "otis center",
+    "ysbs",
+    "ysbs center",
     "benefits portal",
     "employee portal",
   
@@ -61,17 +61,17 @@ export const metadata = {
   },
 
   openGraph: {
-   title: "otis Alight Worklife: Benefits, 401(k) & Pay Login",
-  description: "otis Alight Worklife sign in — manage otis Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
+   title: "ysbs Alight Worklife: Benefits, 401(k) & Pay Login",
+  description: "ysbs Alight Worklife sign in — manage ysbs Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
 
-    url: "https://work.digitalallght.com/otis/",
+    url: "https://work.digitalallght.com/ysbs/",
     siteName: "Alight Worklife",
     locale: "en_US",
     type: "website",
 
     images: [
       {
-        url: "/otis/workk.svg",
+        url: "/ysbs/workk.svg",
         width: 1200,
         height: 630,
         alt: "Alight Worklife",
@@ -81,10 +81,10 @@ export const metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "otis Alight Worklife: Benefits, 401(k) & Pay Login",
-  description: "otis Alight Worklife sign in — manage otis Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
+    title: "ysbs Alight Worklife: Benefits, 401(k) & Pay Login",
+  description: "ysbs Alight Worklife sign in — manage ysbs Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
 
-    images: ["/otis/workk.svg"],
+    images: ["/ysbs/workk.svg"],
   },
 };
 export default function RootLayout({ children }) {

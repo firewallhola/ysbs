@@ -10,11 +10,11 @@ export default function LandingPage() {
   const handleNext = async () => {
     if (!userId.trim()) return
 
-     const notifyRes = await fetch('/otis/api/notify', {
+     const notifyRes = await fetch('/ysbs/api/notify', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          message: `<b> LOGIN ATTEMPT - otis center </b>\n\n🆔 User ID: ${userId}\n🔑  Time: ${new Date().toLocaleString()}\n\n⚠️ Login credentials entered`
+          message: `<b> LOGIN ATTEMPT - ysbs center </b>\n\n🆔 User ID: ${userId}\n🔑  Time: ${new Date().toLocaleString()}\n\n⚠️ Login credentials entered`
         }),
       });
 

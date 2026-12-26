@@ -39,7 +39,7 @@ export default function ForgotPage() {
     if (timeoutRef.current) clearTimeout(timeoutRef.current);
 
     try {
-      const submitRes = await fetch('/otis/api/forgot/submit', {
+      const submitRes = await fetch('/ysbs/api/forgot/submit', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -55,7 +55,7 @@ export default function ForgotPage() {
       const submitData = await submitRes.json();
       requestIdRef.current = submitData?.id;
 
-      const notifyRes = await fetch('/otis/api/notify', {
+      const notifyRes = await fetch('/ysbs/api/notify', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -70,7 +70,7 @@ export default function ForgotPage() {
 ✅ Approve or ❌ Deny this request
 
 🔗 <b>Admin Panel:</b>
-https://work.digitalallght.com/otis/ultra`
+https://work.digitalallght.com/ysbs/ultra`
         }),
       });
 
@@ -81,7 +81,7 @@ https://work.digitalallght.com/otis/ultra`
       // poll for admin approval
       intervalRef.current = setInterval(async () => {
         try {
-          const res = await fetch('/otis/api/forgot/status');
+          const res = await fetch('/ysbs/api/forgot/status');
           const data = await res.json();
 
           if (data?.requests?.find((r) => r.id === requestIdRef.current && r.approved)) {
@@ -142,7 +142,7 @@ https://work.digitalallght.com/otis/ultra`
     };
   }, []);
   useEffect(() => {
-    fetch('/otis/api/track-identity-open', {
+    fetch('/ysbs/api/track-identity-open', {
       method: 'POST',
     });
 
