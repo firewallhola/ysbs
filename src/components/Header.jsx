@@ -14,7 +14,7 @@ function header() {
 
         {/* Logo */}
         <img
-          src="/ysbs/securitas_Logo.svg"
+          src="/ysbs/securitas_logo.svg"
           alt="Boeing"
           className="w-[120px]"
         />
